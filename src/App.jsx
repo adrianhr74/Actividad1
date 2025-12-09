@@ -1,4 +1,4 @@
-import './styles/common.css'
+import './Styles/common.css'
 import React from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Header from './components/Header'

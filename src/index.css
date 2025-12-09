@@ -1,0 +1,4 @@
+:root{--max-width:1100px;--gap:1rem;font-family:Inter, system-ui, Arial}
+body{margin:0;color:#222}
+.app{display:flex;flex-direction:column;min-height:100vh}
+.app__main{flex:1;padding:1rem;max-width:var(--max-width);margin:0 auto}
